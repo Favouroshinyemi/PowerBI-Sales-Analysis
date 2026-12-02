@@ -34,4 +34,4 @@ Working on this project helped me improve my skills in creating KPI cards, desig
 
 This project is part of my ongoing journey into Data Analytics.
 
-#PowerBI #DataAnalytics #Dashboard
+
