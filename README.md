@@ -1,37 +1,71 @@
-# Power BI Sales Dashboard
+# 📊 Power BI Sales Analysis Project
 
 ## Project Overview
-This project involved building an interactive Sales Dashboard using Microsoft Power BI to explore sales performance and present key business metrics in a visual and interactive format.
 
-## Dashboard Features
-The dashboard provides an overview of sales performance through the following KPIs and visualizations:
+This project involved analyzing sales data using Microsoft Power BI. The process covered data cleaning and transformation, data modelling, creating relationships between tables, and developing an interactive sales dashboard to explore business performance.
 
-- **Total Sales** – Overview of total revenue generated.
-- **Total Orders** – Number of orders recorded.
-- **Average Order Value** – Average value of orders.
-- **Total Quantity** – Total units sold.
-- **Sales by City** – Comparison of sales across cities.
-- **Monthly Sales Trend** – Tracking sales performance over time.
-- **Sales by Category** – Analysis of sales across product categories.
-- **Payment Method Analysis** – Breakdown of sales by payment method.
-- **Order Status Analysis** – Overview of order status distribution.
+## Project Process
 
-## Interactive Features
-The dashboard includes slicers to filter and explore data by:
+### 1. Data Cleaning and Transformation
+- Imported the dataset into Power BI.
+- Used Power Query to clean and transform the data.
+- Prepared the tables for analysis.
+- Ensured the data was properly structured for modelling.
+
+### 2. Data Modelling
+- Created relationships between the different tables.
+- Established connections between related data using key columns.
+- Organized the data model to support accurate analysis and reporting.
+
+### 3. Dashboard Development
+
+Created an interactive Sales Dashboard to present key business metrics and sales performance.
+
+## Dashboard Preview
+
+![Sales Dashboard](sales-dashboard-screenshot.png)
+
+## Key Performance Indicators (KPIs)
+
+| KPI | Value |
+|---|---:|
+| Total Sales | 26M |
+| Average Order Value | 481K |
+| Total Quantity Sold | 239 |
+| Total Orders | 53 |
+
+## Dashboard Visualizations
+- Monthly Sales Trend
+- Total Sales by Category
+- Total Sales by City
+- Sales by Order Status
+- Sales by Payment Method
+
+## Interactive Filters
 - City
+- Month
 - Category
 - Payment Method
-- Month
 
 ## Tools Used
 - Microsoft Power BI
 - Power Query
-- Data Visualization
 - DAX
 
-## Key Learning
-Working on this project helped me improve my skills in creating KPI cards, designing interactive dashboards, using slicers, building visualizations and presenting data in a way that makes insights easier to understand.
+## Skills Demonstrated
+- Data Cleaning and Transformation
+- Data Modelling
+- Creating Table Relationships
+- Data Visualization
+- KPI Development
+- Interactive Dashboard Design
 
-This project is part of my ongoing journey into Data Analytics.
+## Key Learning
+
+This project strengthened my practical understanding of the Power BI workflow, from preparing and cleaning raw data to creating relationships between tables and developing an interactive dashboard.
+
+It also helped me understand how data modelling supports meaningful analysis and effective reporting.
+
+This project is part of my continuous learning journey in Data Analytics.
 
 
